@@ -36044,10 +36044,11 @@
     "category": "sortie",
     "frequency": "onetime",
     "release_date": "2024-09-24",
-    "updated": "2024-10-19T12:46:25.5060493Z",
+    "updated": "2026-12-16T21:27:21.0511776Z",
     "unverified": true,
     "prereqs": [
-      1020
+      235,
+      317
     ],
     "requirements": {
       "category": "sortie",
