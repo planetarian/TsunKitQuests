@@ -3,11 +3,10 @@
   "wiki_id": "F139",
   "category": "factory",
   "frequency": "onetime",
-  "updated": "2026-12-20T06:26:05.4145189Z",
+  "updated": "2026-12-20T06:26:38.11939Z",
   "unverified": true,
   "prereqs": [
-    1159,
-    360
+    1159
   ],
   "requirements": {
     "category": "conversion",
